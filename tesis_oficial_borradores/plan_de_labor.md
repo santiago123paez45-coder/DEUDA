@@ -19,7 +19,7 @@ Palabras clave: deuda pública; sostenibilidad de la deuda; vectores autorregres
 
 # 1. Introducción y motivación del estudio
 
-La historia económica argentina repite un ciclo conocido de endeudamiento externo, interrupción de los flujos de capital y cesación de pagos (Rapoport, 2020; Reinhart y Rogoff, 2009). El *default* de 2001 y la reestructuración de 2020 dejaron a la vista hasta qué punto la economía depende de la disponibilidad de divisas. La administración que asumió en diciembre de 2023 heredó un *stock* elevado de pasivos y un acceso muy limitado al crédito voluntario. A partir de 2024 el Tesoro pasó a registrar superávit primario y en diciembre de 2025 volvió a colocar un bono en dólares, bajo ley local y a un rendimiento de 9,26% anual (Secretaría de Finanzas, 2025; Fondo Monetario Internacional [FMI], 2026, anexo II, nota 2). A fines de julio de 2026, la deuda en moneda extranjera de la Administración Central sumaba USD 248.458 millones (Oficina de Presupuesto del Congreso [OPC], 2026). A esa deuda hay que sumarle la que durante buena parte del período quedó en el balance del Banco Central de la República Argentina (BCRA), cuyos pasivos alcanzaron 19,2% del producto interno bruto (PIB) en 2023, incluidos 14,9% en moneda local y 4,3% en moneda extranjera (FMI, 2026, anexo II, cuadro 2).
+La historia económica argentina repite un ciclo conocido de endeudamiento externo, interrupción de los flujos de capital y cesación de pagos (Rapoport, 2000; Reinhart y Rogoff, 2009). El *default* de 2001 y la reestructuración de 2020 dejaron a la vista hasta qué punto la economía depende de la disponibilidad de divisas. La administración que asumió en diciembre de 2023 heredó un *stock* elevado de pasivos y un acceso muy limitado al crédito voluntario. A partir de 2024 el Tesoro pasó a registrar superávit primario y en diciembre de 2025 volvió a colocar un bono en dólares, bajo ley local y a un rendimiento de 9,26% anual (Secretaría de Finanzas, 2025; Fondo Monetario Internacional [FMI], 2026, anexo II, nota 2). A fines de julio de 2026, la deuda en moneda extranjera de la Administración Central sumaba USD 248.458 millones (Oficina de Presupuesto del Congreso [OPC], 2026). A esa deuda hay que sumarle la que durante buena parte del período quedó en el balance del Banco Central de la República Argentina (BCRA), cuyos pasivos alcanzaron 19,2% del producto interno bruto (PIB) en 2023, incluidos 14,9% en moneda local y 4,3% en moneda extranjera (FMI, 2026, anexo II, cuadro 2).
 
 El programa vigente con el FMI pone al superávit primario en el centro de la sostenibilidad de la deuda. El problema que motiva el estudio es si ese superávit alcanza para estabilizar la deuda en el mediano plazo o si el crecimiento, el tipo de cambio real y el riesgo país pesan más que el resultado fiscal. Con más de la mitad de la deuda federal bruta en moneda extranjera, una depreciación real puede mover el cociente de deuda más que varios años de ajuste fiscal.
 
@@ -65,7 +65,7 @@ La literatura regional también encuentra efectos del contexto externo. Adler y 
 
 ## 2.4. Variables a incluir
 
-De la revisión anterior surgen las variables del modelo. Los cuatro determinantes que aparecen en la identidad del FMI son el crecimiento real, el resultado primario, el costo del financiamiento, que se mide con el riesgo país, y el tipo de cambio real. A ellos se suman dos variables externas, la tasa de la FED, por los canales que describe Uribe y Yue (2006) y el papel de las tasas en el ciclo (Neumeyer y Perri, 2005), y el VIX, por los resultados de Adler y Sosa (2013). La deuda entra rezagada en el sistema, como proponen Favero y Giavazzi (2007).
+De la revisión anterior surgen las variables del modelo. Los cuatro determinantes que aparecen en la identidad del FMI son el crecimiento real, el resultado primario, el costo del financiamiento, que se mide con el riesgo país, y el tipo de cambio real. A ellos se suman dos variables externas, la tasa de la FED, por los canales que describen Uribe y Yue (2006) y el papel de las tasas en el ciclo (Neumeyer y Perri, 2005), y el VIX, por los resultados de Adler y Sosa (2013). La deuda entra rezagada en el sistema, como proponen Favero y Giavazzi (2007).
 
 ## 2.5. Aporte de esta investigación
 
@@ -170,7 +170,7 @@ Kwiatkowski, D., Phillips, P. C. B., Schmidt, P., y Shin, Y. (1992). Testing the
 
 Levy Yeyati, E., y Sturzenegger, F. (2023). A balance-sheet approach to fiscal sustainability. *Fiscal Studies*, *44*(1), 61-84. https://doi.org/10.1111/1475-5890.12319
 
-Ley 27.612 de Fortalecimiento de la Sostenibilidad de la Deuda Pública. (2021, 3 de marzo). Boletín Oficial de la República Argentina.
+Ley 27.612 de Fortalecimiento de la Sostenibilidad de la Deuda Pública. (2021, 3 de marzo). Boletín Oficial de la República Argentina. https://www.argentina.gob.ar/normativa/nacional/norma-347532/texto
 
 Lütkepohl, H. (2005). *New introduction to multiple time series analysis*. Springer.
 
@@ -180,7 +180,7 @@ Neumeyer, P. A., y Perri, F. (2005). Business cycles in emerging economies: The 
 
 Oficina de Presupuesto del Congreso [OPC]. (2026, 10 de septiembre). *Operaciones de deuda pública, julio 2026*. https://www.opc.gob.ar/deuda-publica/
 
-Rapoport, M. (2020). *Historia económica, política y social de la Argentina (1880-2003)*. Crítica.
+Rapoport, M. (2000). *Historia económica, política y social de la Argentina (1880-2000)*. Ediciones Macchi.
 
 Reinhart, C. M., y Rogoff, K. S. (2009). *This time is different: Eight centuries of financial folly*. Princeton University Press.
 

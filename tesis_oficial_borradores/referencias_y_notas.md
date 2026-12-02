@@ -77,7 +77,7 @@
 - Perron, P. (1989). The great crash, the oil price shock, and the unit root hypothesis. *Econometrica*, *57*(6), 1361–1401. https://doi.org/10.2307/1913712
 - Pesaran, M. H., y Smith, R. (1995). Estimating long-run relationships from dynamic heterogeneous panels. *Journal of Econometrics*, *68*(1), 79–113. https://doi.org/10.1016/0304-4076(94)01644-F
 - Porto, A. (2020). *Evolución del sector público argentino en el largo plazo* (Documento de Trabajo N.° 36). CEFIP, Universidad Nacional de La Plata. https://www.mfp.econo.unlp.edu.ar/wp-content/uploads/2020/06/DocTrab36.pdf
-- Rapoport, M. (2020). *Historia económica, política y social de la Argentina (1880-2003)*. Crítica.
+- Rapoport, M. (2000). *Historia económica, política y social de la Argentina (1880-2000)*. Ediciones Macchi.
 - Reinhart, C. M., y Rogoff, K. S. (2009). *This time is different: Eight centuries of financial folly*. Princeton University Press.
 - Reinhart, C. M., Rogoff, K. S., y Savastano, M. A. (2003). Debt intolerance. *Brookings Papers on Economic Activity*, *2003*(1), 1–74. https://doi.org/10.1353/eca.2003.0018
 - Renzhi, N., y Beirne, J. (2024). *Global shocks and monetary policy transmission in emerging markets* (ADB Economics Working Paper No. 726). Asian Development Bank. https://doi.org/10.22617/WPS240272-2
@@ -151,7 +151,7 @@ Los +100 puntos básicos de una versión anterior no estaban justificados y se s
 
 | Comentario | Qué se hizo | Dónde |
 |---|---|---|
-| Dar citas para el patrón histórico de crisis de deuda | Comín Comín (2014), Reinhart y Rogoff (2009), Díaz Alejandro (1970), della Paolera y Taylor (2001), Rapoport (2020) | 1.1 |
+| Dar citas para el patrón histórico de crisis de deuda | Comín Comín (2014), Reinhart y Rogoff (2009), Díaz Alejandro (1970), della Paolera y Taylor (2001), Rapoport (2000) | 1.1 |
 | La frase sobre que la solvencia no depende solo del saldo fiscal necesita cita | Ando et al. (2025), Calvo et al. (2003), Levy Yeyati y Sturzenegger (2023) | 1.2 |
 | El texto tiene que ser científico; sacar frases como "reabre un interrogante decisivo" y conectores como "Frente a este dilema" | Reescrito | 1.1 |
 | Sacar la parte de "margen de solvencia para honrar los compromisos" del objetivo | Sacada; el objetivo quedó en evaluar la dinámica y estimar la probabilidad de no estabilización | 1.4 |
